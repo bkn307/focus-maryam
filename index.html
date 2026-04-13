@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Focus Mimi 💖</title>
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <h2> To-Do list </h2>
+
+    <div class="todo-input">
+      <input id="todoInput" placeholder="Add a task..." />
+      <button onclick="addTodo()">+</button>
+    </div>
+
+    <ul id="todoList"></ul>
+
+  </div>
+
+  <!-- MAIN -->
+  <div class="overlay">
+
+    <h1 id="message">Are you ready ?</h1>
+
+    <div class="timer" id="timer">25:00</div>
+
+    <div class="buttons">
+      <button onclick="startTimer()">Start</button>
+      <button onclick="resetTimer()">Reset</button>
+      <button onclick="startBreak()">Break</button>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- 🎧 MUSIC -->
+<audio id="breakMusic" src="break.mp3" preload="auto"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

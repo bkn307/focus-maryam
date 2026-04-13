@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+
+  background-image: url("./bg.jpg");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+
+  color: #0b2545;
+}
+
+/* layout */
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* sidebar */
+.sidebar {
+  width: 280px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  color: #0b2545;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  color: #0b2545;
+}
+
+/* input */
+.todo-input {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.todo-input button {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 10px;
+  background: #0b2545;
+  color: white;
+  cursor: pointer;
+}
+
+/* todo cards */
+#todoList {
+  list-style: none;
+  padding: 0;
+}
+
+#todoList li {
+  background: rgba(255, 255, 255, 0.7);
+  margin: 10px 0;
+  padding: 12px;
+
+  border-radius: 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+
+  transition: 0.25s;
+}
+
+#todoList li:hover {
+  transform: translateY(-3px);
+}
+
+#todoList input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #0b2545;
+}
+
+.todo-text {
+  flex: 1;
+  color: #0b2545;
+  font-weight: 500;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.4;
+}
+
+/* delete button */
+#todoList button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* main */
+.overlay {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* text */
+h1 {
+  color: #0b2545;
+}
+
+.timer {
+  font-size: 80px;
+  font-weight: bold;
+  color: #0b2545;
+  margin: 20px 0;
+}
+
+/* buttons */
+button {
+  margin: 5px;
+  padding: 10px 16px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #0b2545;
+  color: white;
+
+  cursor: pointer;
+}
